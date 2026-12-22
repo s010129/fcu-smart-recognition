@@ -30,6 +30,7 @@
 | 練習 1123 | 3D 視覺：Shape from Shading 與相機投影 | 月球隕石坑 3D 地形重建、花瓶剛體運動投影 | [practice/1123-3d-vision-matlab](practice/1123-3d-vision-matlab) |
 | 練習 1130 | 3D Structure from 2D Motion | PnP 位姿估計、視覺里程計（課程教材與範例程式） | [practice/1130-3d-structure-from-motion](practice/1130-3d-structure-from-motion) |
 | 上課筆記 | 09/21–10/19 課堂操作截圖 | 環境部署、YOLO 推論、perceptron 練習 | [practice/上課筆記_0921-1019.pdf](practice/上課筆記_0921-1019.pdf) |
+| 課程教材 | 課程說明、進度與小專題題目、第一堂課 | 各授課教師的開場講義 | [course-materials](course-materials) |
 | 期末專題 | 跌倒偵測識別（瀏覽器端姿勢估計） | 9 種模型 × 2,017 部影片評估，F1 最高 77.76% | [final-project](final-project) |
 
 ## 期末專題：跌倒偵測識別
@@ -69,6 +70,7 @@ fcu-smart-recognition/
 ├── final-project/            期末專題：跌倒偵測識別
 │   ├── web/                          成果網頁程式（純前端）
 │   └── docs/                         報告、簡報、摘要、海報
+├── course-materials/         課程說明與第一堂課講義
 └── docs/images/              README 用的圖片
 ```
 
