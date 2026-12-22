@@ -7,7 +7,7 @@
 | 檔案 | 說明 |
 | --- | --- |
 | [`construction_safety_cnn.ipynb`](construction_safety_cnn.ipynb) | 完整程式：資料前處理、CNN、訓練、電子圍籬判定（執行時會跳出上傳按鈕，上傳 `construction-ppe.zip`） |
-| `report.pdf` | 實作報告（公開版準備中） |
+| [`report.pdf`](report.pdf) | 實作報告 |
 
 | 混淆矩陣 | 已戴、在危險區外 | 未戴、進入危險區 |
 | --- | --- | --- |

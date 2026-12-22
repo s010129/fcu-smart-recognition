@@ -9,7 +9,7 @@
 | [`01_原始程式_baseline.ipynb`](01_原始程式_baseline.ipynb) | 課堂原始程式，5 epochs，91.50% |
 | [`02_參數調整版.ipynb`](02_參數調整版.ipynb) | 4 層卷積＋BatchNorm＋資料增強＋OneCycleLR |
 | [`03_通道掃描版.ipynb`](03_通道掃描版.ipynb) | 通道 256／512／1024 掃描，再加長訓練 |
-| `report.pdf` | 實驗報告（公開版準備中） |
+| [`report.pdf`](report.pdf) | 實驗報告 |
 
 <img src="../../docs/images/hw1-accuracy-ladder.png" width="640">
 <img src="../../docs/images/hw1-per-class.png" width="640">
