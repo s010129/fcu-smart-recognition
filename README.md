@@ -33,6 +33,7 @@
 
 - **線上成果網頁：** https://pose-detector-six.vercel.app
 - **網頁程式：** [final-project/web](final-project/web)
+- **成果海報：** [A0 海報](final-project/docs/成果海報_A0.pdf)
 - **報告與簡報：** [期末報告簡報](final-project/docs/期末報告簡報.pdf)、[專題完整報告](final-project/docs/專題完整報告.pdf)、[程式碼介紹簡報](final-project/docs/程式碼介紹簡報.pdf)
 
 | 9 種模型的混淆矩陣 | F1-score 比較 |
