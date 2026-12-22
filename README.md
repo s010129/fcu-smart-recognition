@@ -58,22 +58,29 @@
 
 ```
 fcu-smart-recognition/
-├── homework/                 作業
-│   ├── hw1-cnn-fashion-mnist/        CNN 參數調整（5 個 notebook、報告）
-│   └── hw2-construction-safety-cnn/  工地安全檢查 CNN（2 個 notebook、2 份報告）
-├── practice/                 課堂練習
-│   ├── 上課筆記_0921-1019.pdf        上課筆記
-│   ├── 0921-gpu-yolo-intro/          GPU 與 YOLO 入門、課程教材、CUDA／cuDNN 連結
-│   ├── 1012-image-dataset-yolo/      影像蒐集、標註與資料集
-│   ├── 1116-camera-calibration/      相機校正（MATLAB）
-│   ├── 1123-3d-vision-matlab/        Shape from Shading 與相機投影（MATLAB）
-│   ├── 1130-3d-structure-from-motion/ 3D Structure from 2D Motion（MATLAB）
-│   └── 1130-1214-image-localization/ 影像定位：自駕車與 UAV（MATLAB）
-├── final-project/            期末專題：跌倒偵測識別
-│   ├── web/                          成果網頁程式（純前端）
-│   └── docs/                         報告、簡報、摘要、海報
-├── course-materials/         課程說明與第一堂課講義
-└── docs/images/              README 用的圖片
+├── homework/                          作業
+│   ├── hw1-cnn-fashion-mnist/         CNN 參數調整（Fashion-MNIST）
+│   │   ├── 01–05_*.ipynb              5 個版本的 notebook
+│   │   ├── report.pdf                 實驗報告
+│   │   └── 課程教材/                  CNN 投影片、Colab 操作手冊
+│   └── hw2-construction-safety-cnn/   工地安全檢查 CNN
+│       ├── 01–02_*.ipynb              1000 epochs 版、早期 30 epochs 版
+│       ├── report*.pdf                實作報告（正式版、早期版）
+│       └── 課程教材/                  工地安全投影片、CNN 操作手冊
+├── practice/                          課堂練習
+│   ├── 上課筆記_0921-1019.pdf
+│   ├── 0921-gpu-yolo-intro/           GPU 與 YOLO 入門、CUDA／cuDNN 連結、課程教材
+│   ├── 1012-image-dataset-yolo/       影像蒐集、標註與 YOLO 資料集、課程教材
+│   ├── 1116-camera-calibration/       相機校正：棋盤格照片、校正參數、MATLAB 證書、課程教材
+│   ├── 1123-3d-vision-matlab/         Shape from Shading 與相機投影截圖、課程教材
+│   ├── 1130-3d-structure-from-motion/ 3D Structure from 2D Motion 課程教材
+│   └── 1130-1214-image-localization/  影像定位：自駕車與 UAV 課程教材
+├── final-project/                     期末專題：跌倒偵測識別
+│   ├── web/                           成果網頁程式（純前端）
+│   └── docs/                          報告、簡報、摘要、海報
+│       └── 示範影片_跌倒偵測.mp4      系統示範影片（無聲、有字幕）
+├── course-materials/                  課程說明、進度與小專題題目、第一堂課講義
+└── docs/images/                       README 用的圖片
 ```
 
 ## 怎麼執行
