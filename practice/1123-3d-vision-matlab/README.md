@@ -11,4 +11,13 @@
 
 相機內參矩陣 K 來自 [11/16 相機校正](../1116-camera-calibration)。
 
-MATLAB 程式碼尚未放上。
+## 課程教材
+
+課堂發的教材，版權屬課程授課教師：
+
+- [第二週 Compute Fundamental Matrix（投影片）](課程教材/第二週_Compute_Fundamental_Matrix.pdf)：基礎矩陣、RANSAC、Shape from Shading、BRDF 與 Phong 反射模型
+- [`T20261123/`](課程教材/T20261123)：課堂 MATLAB 範例程式（BRDF／Shape from Shading、月球表面、PnP 位姿估計、RANSAC 內點篩選）
+
+課堂壓縮檔裡另有第三方的 [BRDFcapture](https://github.com/shidahe/BRDFcapture) 專案與材質照片，未放在這裡，需要時到原專案下載。
+
+我的 MATLAB 程式碼尚未放上。

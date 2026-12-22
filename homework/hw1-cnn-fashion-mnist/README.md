@@ -17,3 +17,10 @@
 <img src="../../docs/images/hw1-per-class.png" width="640">
 
 **執行環境：** Google Colab，Tesla T4，PyTorch。
+
+## 課程教材
+
+課堂發的教材，版權屬課程授課教師：
+
+- [機器學習與卷積神經網路概論（投影片）](課程教材/機器學習與卷積神經網路概論.pdf)
+- [Google Colab CNN 教學操作手冊（notebook）](課程教材/Google_Colab_CNN_教學操作手冊.ipynb)

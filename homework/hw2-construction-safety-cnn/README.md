@@ -16,3 +16,12 @@
 | <img src="../../docs/images/hw2-confusion.png" width="260"> | <img src="../../docs/images/hw2-safe.png" width="240"> | <img src="../../docs/images/hw2-alarm.png" width="240"> |
 
 **資料集：** Ultralytics Construction-PPE v1.0.0（2025 年 1 月版，AGPL-3.0），未放在本 repo。
+
+## 課程教材
+
+課堂發的教材，版權屬課程授課教師：
+
+- [工地安全檢查實作範例（投影片）](課程教材/工地安全檢查實作範例.pdf)
+- [工地安全檢查 CNN 實作操作手冊（notebook）](課程教材/工地安全檢查_CNN_實作操作手冊.ipynb)
+
+課堂另外提供的「安全帽／背心 dataset」有資料集本身的授權，不放在這裡。

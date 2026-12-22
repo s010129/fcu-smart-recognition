@@ -28,6 +28,7 @@
 | 練習 1012 | 影像資料蒐集、標註與 YOLO 資料集 | 自建 coffee_mug 資料集（YOLO 格式） | [practice/1012-image-dataset-yolo](practice/1012-image-dataset-yolo) |
 | 練習 1116 | 相機校正（MATLAB） | 手機棋盤格照片 10 張、校正參數、MATLAB 入門之旅證書 | [practice/1116-camera-calibration](practice/1116-camera-calibration) |
 | 練習 1123 | 3D 視覺：Shape from Shading 與相機投影 | 月球隕石坑 3D 地形重建、花瓶剛體運動投影 | [practice/1123-3d-vision-matlab](practice/1123-3d-vision-matlab) |
+| 練習 1130 | 3D Structure from 2D Motion | PnP 位姿估計、視覺里程計（課程教材與範例程式） | [practice/1130-3d-structure-from-motion](practice/1130-3d-structure-from-motion) |
 | 上課筆記 | 09/21–10/19 課堂操作截圖 | 環境部署、YOLO 推論、perceptron 練習 | [practice/上課筆記_0921-1019.pdf](practice/上課筆記_0921-1019.pdf) |
 | 期末專題 | 跌倒偵測識別（瀏覽器端姿勢估計） | 9 種模型 × 2,017 部影片評估，F1 最高 77.76% | [final-project](final-project) |
 
@@ -63,7 +64,8 @@ fcu-smart-recognition/
 │   ├── 0921-gpu-yolo-intro/          GPU 與 YOLO 入門、課程教材、CUDA／cuDNN 連結
 │   ├── 1012-image-dataset-yolo/      影像蒐集、標註與資料集
 │   ├── 1116-camera-calibration/      相機校正（MATLAB）
-│   └── 1123-3d-vision-matlab/        Shape from Shading 與相機投影（MATLAB）
+│   ├── 1123-3d-vision-matlab/        Shape from Shading 與相機投影（MATLAB）
+│   └── 1130-3d-structure-from-motion/ 3D Structure from 2D Motion（MATLAB）
 ├── final-project/            期末專題：跌倒偵測識別
 │   ├── web/                          成果網頁程式（純前端）
 │   └── docs/                         報告、簡報、摘要、海報
@@ -79,4 +81,5 @@ fcu-smart-recognition/
 
 - `final-project/web/` 以 [AGPL-3.0](final-project/web/LICENSE) 授權（內含 AGPL-3.0 的 YOLOv8 模型）。
 - 其餘作業與練習程式為課程作業，僅供學習參考。
+- 各資料夾中 `課程教材/` 內的投影片、操作手冊與範例程式為課堂發放的教材，版權屬授課教師。
 - 資料集：[Fashion-MNIST](https://github.com/zalandoresearch/fashion-mnist)（MIT）、[Ultralytics Construction-PPE](https://docs.ultralytics.com/datasets/detect/construction-ppe/)（AGPL-3.0）、Ivan Ursul (2025) [Video-Based Fall Detection Dataset](https://doi.org/10.6084/m9.figshare.28596332.v2)（CC BY 4.0）。資料集影像不放在本 repo。
