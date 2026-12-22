@@ -8,8 +8,8 @@
 | --- | --- |
 | [`01_construction_safety_cnn_1000epochs.ipynb`](01_construction_safety_cnn_1000epochs.ipynb) | **報告採用的版本**：1000 epochs、AdamW＋cosine 學習率，依驗證集挑權重（第 580 個 epoch，驗證 92.28%），測試集 96.55%，含執行輸出 |
 | [`02_早期版_30epochs.ipynb`](02_早期版_30epochs.ipynb) | 較早的 30 epochs 版本（執行時會跳出上傳按鈕，上傳 `construction-ppe.zip`），未含輸出 |
+| [`report.pdf`](report.pdf) | **實作報告**（對應 01 的 1000 epochs 版本） |
 | [`report_早期版_30epochs_96.98.pdf`](report_早期版_30epochs_96.98.pdf) | 早期 30 epochs 版本的報告（測試集 96.98%，依測試集挑權重） |
-| [`report.pdf`](report.pdf) | 實作報告 |
 
 | 混淆矩陣 | 已戴、在危險區外 | 未戴、進入危險區 |
 | --- | --- | --- |

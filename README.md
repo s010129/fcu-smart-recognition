@@ -23,8 +23,9 @@
 | --- | --- | --- | --- |
 | 作業 1 | CNN 參數調整（Fashion-MNIST） | 測試準確度 91.50% → **95.85%** | [homework/hw1-cnn-fashion-mnist](homework/hw1-cnn-fashion-mnist) |
 | 作業 2 | 工地安全檢查 CNN（安全帽辨識＋電子圍籬） | 測試準確度 **96.55%**，四種警報情境全部正確 | [homework/hw2-construction-safety-cnn](homework/hw2-construction-safety-cnn) |
-| 練習 0921 | GPU 環境與 YOLO 物件偵測入門 | Colab T4 跑 YOLO 偵測、OpenCV 影像處理 | [practice/0921-gpu-yolo-intro](practice/0921-gpu-yolo-intro) |
+| 練習 0921 | GPU 環境與 YOLO 物件偵測入門 | Colab T4 跑 YOLO 偵測、OpenCV 影像處理；附課程教材、CUDA／cuDNN 下載連結 | [practice/0921-gpu-yolo-intro](practice/0921-gpu-yolo-intro) |
 | 練習 1012 | 影像資料蒐集、標註與 YOLO 資料集 | 自建 coffee_mug 資料集（YOLO 格式） | [practice/1012-image-dataset-yolo](practice/1012-image-dataset-yolo) |
+| 上課筆記 | 09/21–10/19 課堂操作截圖 | 環境部署、YOLO 推論、perceptron 練習 | [practice/上課筆記_0921-1019.pdf](practice/上課筆記_0921-1019.pdf) |
 | 期末專題 | 跌倒偵測識別（瀏覽器端姿勢估計） | 9 種模型 × 2,017 部影片評估，F1 最高 77.76% | [final-project](final-project) |
 
 ## 期末專題：跌倒偵測識別
@@ -34,7 +35,7 @@
 - **線上成果網頁：** https://pose-detector-six.vercel.app
 - **網頁程式：** [final-project/web](final-project/web)
 - **成果海報：** [A0 海報](final-project/docs/成果海報_A0.pdf)
-- **報告與簡報：** [期末報告簡報](final-project/docs/期末報告簡報.pdf)、[專題完整報告](final-project/docs/專題完整報告.pdf)、[程式碼介紹簡報](final-project/docs/程式碼介紹簡報.pdf)
+- **報告與簡報：** [期末報告簡報](final-project/docs/期末報告簡報.pdf)、[專題完整報告](final-project/docs/專題完整報告.pdf)、[專題摘要](final-project/docs/專題摘要.pdf)、[程式碼介紹簡報](final-project/docs/程式碼介紹簡報.pdf)、[進度報告簡報 v3](final-project/docs/專題進度報告簡報_v3.pdf)
 
 | 9 種模型的混淆矩陣 | F1-score 比較 |
 | --- | --- |
@@ -51,14 +52,15 @@
 ```
 fcu-smart-recognition/
 ├── homework/                 作業
-│   ├── hw1-cnn-fashion-mnist/        CNN 參數調整（Fashion-MNIST）
-│   └── hw2-construction-safety-cnn/  工地安全檢查 CNN
+│   ├── hw1-cnn-fashion-mnist/        CNN 參數調整（5 個 notebook、報告）
+│   └── hw2-construction-safety-cnn/  工地安全檢查 CNN（2 個 notebook、2 份報告）
 ├── practice/                 課堂練習
-│   ├── 0921-gpu-yolo-intro/          GPU 與 YOLO 入門
+│   ├── 上課筆記_0921-1019.pdf        上課筆記
+│   ├── 0921-gpu-yolo-intro/          GPU 與 YOLO 入門、課程教材、CUDA／cuDNN 連結
 │   └── 1012-image-dataset-yolo/      影像蒐集、標註與資料集
 ├── final-project/            期末專題：跌倒偵測識別
 │   ├── web/                          成果網頁程式（純前端）
-│   └── docs/                         報告、簡報、海報
+│   └── docs/                         報告、簡報、摘要、海報
 └── docs/images/              README 用的圖片
 ```
 
