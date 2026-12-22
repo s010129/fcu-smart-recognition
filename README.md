@@ -2,7 +2,7 @@
 
 # 智慧辨識檢測與應用 · 課程作品集
 
-**逢甲大學 115 學年度第 1 學期｜（班級）｜（你的名字）**
+**逢甲大學 115 學年度第 1 學期｜電機三甲｜林澤毅**
 
 作業程式、課堂練習與期末專題（跌倒偵測識別）
 
@@ -21,10 +21,10 @@
 
 | 類別 | 內容 | 重點成果 | 連結 |
 | --- | --- | --- | --- |
-| 作業 1 | CNN 參數調整（Fashion-MNIST） | （填你的測試準確度） | [homework/hw1-cnn-fashion-mnist](homework/hw1-cnn-fashion-mnist) |
-| 作業 2 | 工地安全檢查 CNN（安全帽辨識＋電子圍籬） | （填你的測試準確度） | [homework/hw2-construction-safety-cnn](homework/hw2-construction-safety-cnn) |
-| 練習 0921 | GPU 環境與 YOLO 物件偵測入門 | （填你的成果） | [practice/0921-gpu-yolo-intro](practice/0921-gpu-yolo-intro) |
-| 練習 1012 | 影像資料蒐集、標註與 YOLO 資料集 | （填你的成果） | [practice/1012-image-dataset-yolo](practice/1012-image-dataset-yolo) |
+| 作業 1 | CNN 參數調整（Fashion-MNIST） | 測試準確度 91.50% → **95.85%** | [homework/hw1-cnn-fashion-mnist](homework/hw1-cnn-fashion-mnist) |
+| 作業 2 | 工地安全檢查 CNN（安全帽辨識＋電子圍籬） | 測試準確度 **96.55%**，四種警報情境全部正確 | [homework/hw2-construction-safety-cnn](homework/hw2-construction-safety-cnn) |
+| 練習 0921 | GPU 環境與 YOLO 物件偵測入門 | Colab T4 跑 YOLO 偵測、OpenCV 影像處理 | [practice/0921-gpu-yolo-intro](practice/0921-gpu-yolo-intro) |
+| 練習 1012 | 影像資料蒐集、標註與 YOLO 資料集 | 自建 coffee_mug 資料集（YOLO 格式） | [practice/1012-image-dataset-yolo](practice/1012-image-dataset-yolo) |
 | 期末專題 | 跌倒偵測識別（瀏覽器端姿勢估計） | 9 種模型 × 2,017 部影片評估，F1 最高 77.76% | [final-project](final-project) |
 
 ## 期末專題：跌倒偵測識別
@@ -41,7 +41,9 @@
 
 ## 作業成果一覽
 
-（把作業的結果圖放到 `docs/images/`，再用 `![說明](docs/images/檔名.png)` 插在這裡）
+| 作業 1：各版本準確度 | 作業 2：警報畫面 |
+| --- | --- |
+| <img src="docs/images/hw1-accuracy-ladder.png" width="420"> | <img src="docs/images/hw2-alarm.png" width="300"> |
 
 ## 資料夾結構
 
