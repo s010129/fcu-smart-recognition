@@ -6,6 +6,7 @@
 
 - **線上成果網頁：** https://pose-detector-six.vercel.app
 - **網頁程式：** [`web/`](web)（純前端，HTML／CSS／JavaScript）
+- **示範影片：** [示範影片_跌倒偵測.mp4](docs/示範影片_跌倒偵測.mp4)（2 分 30 秒，無聲、有字幕）
 - **報告與簡報：** [`docs/`](docs)
   - [期末報告簡報](docs/期末報告簡報.pdf)、[專題完整報告](docs/專題完整報告.pdf)、[專題摘要](docs/專題摘要.pdf)
   - [成果海報 A0](docs/成果海報_A0.pdf)、[程式碼介紹簡報](docs/程式碼介紹簡報.pdf)、[進度報告簡報 v3](docs/專題進度報告簡報_v3.pdf)

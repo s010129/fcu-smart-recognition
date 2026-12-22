@@ -9,6 +9,7 @@
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](#)
 [![PyTorch](https://img.shields.io/badge/PyTorch-CNN-EE4C2C?logo=pytorch&logoColor=white)](#)
 [![Google Colab](https://img.shields.io/badge/Colab-T4%20GPU-F9AB00?logo=googlecolab&logoColor=white)](#)
+[![MATLAB](https://img.shields.io/badge/MATLAB-Computer%20Vision-0076A8)](#)
 [![YOLO](https://img.shields.io/badge/Ultralytics-YOLO-111F68)](#)
 [![JavaScript](https://img.shields.io/badge/JavaScript-Web%20App-F7DF1E?logo=javascript&logoColor=black)](final-project/web)
 [![Live Demo](https://img.shields.io/badge/Demo-pose--detector--six.vercel.app-000000?logo=vercel&logoColor=white)](https://pose-detector-six.vercel.app)
@@ -25,6 +26,8 @@
 | 作業 2 | 工地安全檢查 CNN（安全帽辨識＋電子圍籬） | 測試準確度 **96.55%**，四種警報情境全部正確 | [homework/hw2-construction-safety-cnn](homework/hw2-construction-safety-cnn) |
 | 練習 0921 | GPU 環境與 YOLO 物件偵測入門 | Colab T4 跑 YOLO 偵測、OpenCV 影像處理；附課程教材、CUDA／cuDNN 下載連結 | [practice/0921-gpu-yolo-intro](practice/0921-gpu-yolo-intro) |
 | 練習 1012 | 影像資料蒐集、標註與 YOLO 資料集 | 自建 coffee_mug 資料集（YOLO 格式） | [practice/1012-image-dataset-yolo](practice/1012-image-dataset-yolo) |
+| 練習 1116 | 相機校正（MATLAB） | 手機棋盤格照片 10 張、校正參數、MATLAB 入門之旅證書 | [practice/1116-camera-calibration](practice/1116-camera-calibration) |
+| 練習 1123 | 3D 視覺：Shape from Shading 與相機投影 | 月球隕石坑 3D 地形重建、花瓶剛體運動投影 | [practice/1123-3d-vision-matlab](practice/1123-3d-vision-matlab) |
 | 上課筆記 | 09/21–10/19 課堂操作截圖 | 環境部署、YOLO 推論、perceptron 練習 | [practice/上課筆記_0921-1019.pdf](practice/上課筆記_0921-1019.pdf) |
 | 期末專題 | 跌倒偵測識別（瀏覽器端姿勢估計） | 9 種模型 × 2,017 部影片評估，F1 最高 77.76% | [final-project](final-project) |
 
@@ -35,6 +38,7 @@
 - **線上成果網頁：** https://pose-detector-six.vercel.app
 - **網頁程式：** [final-project/web](final-project/web)
 - **成果海報：** [A0 海報](final-project/docs/成果海報_A0.pdf)
+- **示範影片：** [示範影片（2 分 30 秒，無聲、有字幕）](final-project/docs/示範影片_跌倒偵測.mp4)
 - **報告與簡報：** [期末報告簡報](final-project/docs/期末報告簡報.pdf)、[專題完整報告](final-project/docs/專題完整報告.pdf)、[專題摘要](final-project/docs/專題摘要.pdf)、[程式碼介紹簡報](final-project/docs/程式碼介紹簡報.pdf)、[進度報告簡報 v3](final-project/docs/專題進度報告簡報_v3.pdf)
 
 | 9 種模型的混淆矩陣 | F1-score 比較 |
@@ -57,7 +61,9 @@ fcu-smart-recognition/
 ├── practice/                 課堂練習
 │   ├── 上課筆記_0921-1019.pdf        上課筆記
 │   ├── 0921-gpu-yolo-intro/          GPU 與 YOLO 入門、課程教材、CUDA／cuDNN 連結
-│   └── 1012-image-dataset-yolo/      影像蒐集、標註與資料集
+│   ├── 1012-image-dataset-yolo/      影像蒐集、標註與資料集
+│   ├── 1116-camera-calibration/      相機校正（MATLAB）
+│   └── 1123-3d-vision-matlab/        Shape from Shading 與相機投影（MATLAB）
 ├── final-project/            期末專題：跌倒偵測識別
 │   ├── web/                          成果網頁程式（純前端）
 │   └── docs/                         報告、簡報、摘要、海報
