@@ -29,6 +29,7 @@
 | 練習 1116 | 相機校正（MATLAB） | 手機棋盤格照片 10 張、校正參數、MATLAB 入門之旅證書 | [practice/1116-camera-calibration](practice/1116-camera-calibration) |
 | 練習 1123 | 3D 視覺：Shape from Shading 與相機投影 | 月球隕石坑 3D 地形重建、花瓶剛體運動投影 | [practice/1123-3d-vision-matlab](practice/1123-3d-vision-matlab) |
 | 練習 1130 | 3D Structure from 2D Motion | PnP 位姿估計、視覺里程計（課程教材與範例程式） | [practice/1130-3d-structure-from-motion](practice/1130-3d-structure-from-motion) |
+| 練習 1130–1214 | 影像定位（黃清輝老師） | 自駕車與 UAV 影像定位、車輛定位系統技術（課程教材） | [practice/1130-1214-image-localization](practice/1130-1214-image-localization) |
 | 上課筆記 | 09/21–10/19 課堂操作截圖 | 環境部署、YOLO 推論、perceptron 練習 | [practice/上課筆記_0921-1019.pdf](practice/上課筆記_0921-1019.pdf) |
 | 課程教材 | 課程說明、進度與小專題題目、第一堂課 | 各授課教師的開場講義 | [course-materials](course-materials) |
 | 期末專題 | 跌倒偵測識別（瀏覽器端姿勢估計） | 9 種模型 × 2,017 部影片評估，F1 最高 77.76% | [final-project](final-project) |
@@ -66,7 +67,8 @@ fcu-smart-recognition/
 │   ├── 1012-image-dataset-yolo/      影像蒐集、標註與資料集
 │   ├── 1116-camera-calibration/      相機校正（MATLAB）
 │   ├── 1123-3d-vision-matlab/        Shape from Shading 與相機投影（MATLAB）
-│   └── 1130-3d-structure-from-motion/ 3D Structure from 2D Motion（MATLAB）
+│   ├── 1130-3d-structure-from-motion/ 3D Structure from 2D Motion（MATLAB）
+│   └── 1130-1214-image-localization/ 影像定位：自駕車與 UAV（MATLAB）
 ├── final-project/            期末專題：跌倒偵測識別
 │   ├── web/                          成果網頁程式（純前端）
 │   └── docs/                         報告、簡報、摘要、海報
