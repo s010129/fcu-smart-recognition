@@ -9,6 +9,8 @@
 | 11/30 | [3D Structure from 2D Motion](1130-3d-structure-from-motion) | PnP 位姿估計、視覺里程計、SIFT、RANSAC（課程教材） |
 | 11/30–12/14 | [影像定位（黃清輝老師）](1130-1214-image-localization) | GPS 圍籬、自駕車與 UAV 影像定位、車輛定位系統技術（課程教材） |
 
-另有 [上課筆記（09/21–10/19）](上課筆記_0921-1019.pdf)：環境部署、YOLO 推論與 perceptron 練習的操作截圖。
+另有 [上課筆記（09/21–10/19）](上課筆記_0921-1019.pdf)：環境部署、YOLO 推論與 perceptron 練習的操作截圖（第 11 頁的人物照片已打碼）。
+
+11/30 之後的練習以 MATLAB 為主；整門課的課程說明與第一堂課講義在 [`course-materials/`](../course-materials)。
 
 含第三方照片的圖片輸出已從 notebook 移除，重新執行即可產生。

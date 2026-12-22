@@ -4,7 +4,7 @@
 
 **逢甲大學 115 學年度第 1 學期｜電機三甲｜林澤毅**
 
-作業程式、課堂練習與期末專題（跌倒偵測識別）
+作業程式、課堂練習、期末專題（跌倒偵測識別）與課程教材
 
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](#)
 [![PyTorch](https://img.shields.io/badge/PyTorch-CNN-EE4C2C?logo=pytorch&logoColor=white)](#)
@@ -22,12 +22,12 @@
 
 | 類別 | 內容 | 重點成果 | 連結 |
 | --- | --- | --- | --- |
-| 作業 1 | CNN 參數調整（Fashion-MNIST） | 測試準確度 91.50% → **95.85%** | [homework/hw1-cnn-fashion-mnist](homework/hw1-cnn-fashion-mnist) |
-| 作業 2 | 工地安全檢查 CNN（安全帽辨識＋電子圍籬） | 測試準確度 **96.55%**，四種警報情境全部正確 | [homework/hw2-construction-safety-cnn](homework/hw2-construction-safety-cnn) |
+| 作業 1 | CNN 參數調整（Fashion-MNIST） | 測試準確度 91.50% → **95.85%**；附課程教材 | [homework/hw1-cnn-fashion-mnist](homework/hw1-cnn-fashion-mnist) |
+| 作業 2 | 工地安全檢查 CNN（安全帽辨識＋電子圍籬） | 測試準確度 **96.55%**，四種警報情境全部正確；附課程教材 | [homework/hw2-construction-safety-cnn](homework/hw2-construction-safety-cnn) |
 | 練習 0921 | GPU 環境與 YOLO 物件偵測入門 | Colab T4 跑 YOLO 偵測、OpenCV 影像處理；附課程教材、CUDA／cuDNN 下載連結 | [practice/0921-gpu-yolo-intro](practice/0921-gpu-yolo-intro) |
-| 練習 1012 | 影像資料蒐集、標註與 YOLO 資料集 | 自建 coffee_mug 資料集（YOLO 格式） | [practice/1012-image-dataset-yolo](practice/1012-image-dataset-yolo) |
-| 練習 1116 | 相機校正（MATLAB） | 手機棋盤格照片 10 張、校正參數、MATLAB 入門之旅證書 | [practice/1116-camera-calibration](practice/1116-camera-calibration) |
-| 練習 1123 | 3D 視覺：Shape from Shading 與相機投影 | 月球隕石坑 3D 地形重建、花瓶剛體運動投影 | [practice/1123-3d-vision-matlab](practice/1123-3d-vision-matlab) |
+| 練習 1012 | 影像資料蒐集、標註與 YOLO 資料集 | 自建 coffee_mug 資料集（YOLO 格式）；附課程教材 | [practice/1012-image-dataset-yolo](practice/1012-image-dataset-yolo) |
+| 練習 1116 | 相機校正（MATLAB） | 手機棋盤格照片 10 張、校正參數、MATLAB 入門之旅證書；附 testCNN 範例 | [practice/1116-camera-calibration](practice/1116-camera-calibration) |
+| 練習 1123 | 3D 視覺：Shape from Shading 與相機投影 | 月球隕石坑與肖像的 3D 重建、花瓶剛體運動投影；附課程教材與範例程式 | [practice/1123-3d-vision-matlab](practice/1123-3d-vision-matlab) |
 | 練習 1130 | 3D Structure from 2D Motion | PnP 位姿估計、視覺里程計（課程教材與範例程式） | [practice/1130-3d-structure-from-motion](practice/1130-3d-structure-from-motion) |
 | 練習 1130–1214 | 影像定位（黃清輝老師） | 自駕車與 UAV 影像定位、車輛定位系統技術（課程教材） | [practice/1130-1214-image-localization](practice/1130-1214-image-localization) |
 | 上課筆記 | 09/21–10/19 課堂操作截圖 | 環境部署、YOLO 推論、perceptron 練習 | [practice/上課筆記_0921-1019.pdf](practice/上課筆記_0921-1019.pdf) |
@@ -92,5 +92,6 @@ fcu-smart-recognition/
 
 - `final-project/web/` 以 [AGPL-3.0](final-project/web/LICENSE) 授權（內含 AGPL-3.0 的 YOLOv8 模型）。
 - 其餘作業與練習程式為課程作業，僅供學習參考。
-- 各資料夾中 `課程教材/` 內的投影片、操作手冊與範例程式為課堂發放的教材，版權屬授課教師。
+- 公開的報告、簡報與筆記已拿掉學號；畫面中組員以外的人臉與圖庫照片已打碼。示範影片由組員演出並取得同意。
+- [`course-materials/`](course-materials) 與各資料夾中 `課程教材/` 內的投影片、操作手冊與範例程式為課堂發放的教材，版權屬授課教師；其中同學姓名與臉部已遮蓋。
 - 資料集：[Fashion-MNIST](https://github.com/zalandoresearch/fashion-mnist)（MIT）、[Ultralytics Construction-PPE](https://docs.ultralytics.com/datasets/detect/construction-ppe/)（AGPL-3.0）、Ivan Ursul (2025) [Video-Based Fall Detection Dataset](https://doi.org/10.6084/m9.figshare.28596332.v2)（CC BY 4.0）。資料集影像不放在本 repo。

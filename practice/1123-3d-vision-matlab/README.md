@@ -20,4 +20,4 @@
 
 課堂壓縮檔裡另有第三方的 [BRDFcapture](https://github.com/shidahe/BRDFcapture) 專案與材質照片，未放在這裡，需要時到原專案下載。
 
-我的 MATLAB 程式碼尚未放上。
+這份作業繳交的是執行結果截圖，自己寫的 MATLAB 程式碼未收錄。
