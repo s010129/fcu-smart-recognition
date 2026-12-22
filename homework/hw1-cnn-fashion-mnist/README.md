@@ -9,6 +9,8 @@
 | [`01_原始程式_baseline.ipynb`](01_原始程式_baseline.ipynb) | 課堂原始程式，5 epochs，91.50% |
 | [`02_參數調整版.ipynb`](02_參數調整版.ipynb) | 4 層卷積＋BatchNorm＋資料增強＋OneCycleLR |
 | [`03_通道掃描版.ipynb`](03_通道掃描版.ipynb) | 通道 256／512／1024 掃描，再加長訓練 |
+| [`04_只改參數版_93.36.ipynb`](04_只改參數版_93.36.ipynb) | 對照組：不改架構只改參數，20 epochs，93.36% |
+| [`05_改架構版_WRN_95.85.ipynb`](05_改架構版_WRN_95.85.ipynb) | **最終版**：WRN-16-8＋Random Erasing＋label smoothing，80 epochs，95.85% |
 | [`report.pdf`](report.pdf) | 實驗報告 |
 
 <img src="../../docs/images/hw1-accuracy-ladder.png" width="640">
